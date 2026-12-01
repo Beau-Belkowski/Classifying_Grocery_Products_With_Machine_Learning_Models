@@ -3,8 +3,8 @@
 As a group we needed to come up with a research question we could answer using classification machine learning models. 
 While exploring the internet for possible research topics we discovered a grocery store supply chain data set. 
 This data set had a variable called ABC class which none of us had ever heard before. 
-We decided to make our research question "What is ABC class?". We then used machine learning models to figure out what variables had the largest impact on ABC class. 
-We were then able to figure out what ABC class was based on its relationship with the other variables.
+We decided to make our research question "What is ABC class?". We used machine learning models to figure out what variables had the largest impact on ABC class. 
+We were then able to figure out what ABC class was based on its relationship with the other variables. The other part of the project was figuring out which type of machine learning model worked best at making predictions for our scenario. We used the model accuracies to compare them and made visualizations to demonstrate their differences.
 
 ### Beau's Contribution -
 
