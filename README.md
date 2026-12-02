@@ -1,3 +1,5 @@
+# Classifying Grocery Products With Machine Learning Models
+
 ### Project Inspiration -
 
 As a group we needed to come up with a research question we could answer using classification machine learning models. 
